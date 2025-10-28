@@ -23,13 +23,11 @@ It uses the **Rich** library for beautiful console output and stores results in 
 | **Language** | Python 3 |
 | **Type** | CLI Tool |
 | **Category** | Network Automation / SSL Monitoring |
-
 ---
 
 ## ⚙️ Installation
 
-### 1. Clone the Repository
-```bash
+### 1. Clone the Repository and open 
 git clone https://github.com/BlackEag1e/netscaler-ssl-inspector.git
 cd netscaler-ssl-inspector
 
